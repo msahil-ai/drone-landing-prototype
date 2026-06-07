@@ -18,8 +18,6 @@ This project bridges the gap between raw computer vision and deterministic robot
 
 The pipeline is built on a 5-layer modular architecture that fuses semantic deep learning with geometric terrain analysis.
 
-![Architecture Pipeline](image_3c232b.png)
-
 ### The 5-Layer Pipeline:
 1. **Layer 1: Semantic Perception (YOLOv8n):** A highly optimized edge model fine-tuned on the VisDrone dataset to extract real-time bounding boxes of dynamic obstacles from top-down perspectives.
 2. **Layer 2: Depth Estimation (Depth Anything V2):** Recovers approximate surface geometry and per-pixel distance maps from a single 2-D RGB image to detect steep slopes and edge drop-offs.
@@ -35,7 +33,6 @@ The current iteration features an explainable UI that overlays the calculated co
 
 *Notice how the sensor fusion successfully identifies the smooth concrete plaza as a safe zone (Blue) while actively penalizing the unannotated tree canopies (Red/Yellow) due to the Canny texture analysis.*
 
-![Streamlit Dashboard](Screenshot%202026-06-07%20235706.jpg)
 
 ---
 
@@ -78,6 +75,4 @@ The immediate next phase of this project involves translating this validated Pyt
 
 *Developed for research into Intelligent Software Systems and Human-AI Robotic Collaboration.*
 
-```
 
-```
