@@ -1,0 +1,90 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env.*
+.venv/
+ENV/
+env/
+
+# files
+images/
+annotations/
+checkpoints/
+yolov8n.pt
+yolov8n.yaml
+
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Local Python environment settings
+python_env/
+
+# macOS
+*.DS_Store
+
+# Windows
+Thumbs.db
+
+# Ignore sensitive local files
+secrets.toml
+*.env
+
+# Ignore compiled C files
+*.so
+
+# Ignore pip cache directory
+pip-wheel-metadata/
+
+# Ignore Sphinx build files
+docs/_build/
+
+# Optional: ignore model checkpoints and weights if generated locally
+# Uncomment if you do not want to track large .pt files
+# *.pt
